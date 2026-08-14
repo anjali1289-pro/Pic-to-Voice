@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PictoVoice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>PictoVoice</h1>
+      <p class="subtitle">Upload an image — get a caption & voice output</p>
+    </header>
+
+    <section class="uploader">
+      <div id="dropzone" class="dropzone">
+        <input id="fileInput" type="file" accept="image/*" />
+        <div class="drop-inner">
+          <svg width="48" height="48" viewBox="0 0 24 24"><path fill="currentColor" d="M5 20h14v-2H5v2zM17 9l-5-5-5 5h3v6h4V9h3z"/></svg>
+          <div class="text">Drop image here or click to browse</div>
+          <div class="sub">Supported: jpg, png, jpeg, gif</div>
+        </div>
+      </div>
+      <div id="loading" class="loading" hidden>Generating caption... ⏳</div>
+    </section>
+
+    <section class="result" id="result" hidden>
+      <div class="card">
+        <div class="img-wrap">
+          <img id="preview" alt="preview" />
+        </div>
+        <div class="info">
+          <h3>Caption</h3>
+          <p id="captionText" class="caption"></p>
+          <audio id="audio" controls></audio>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Presentation-ready demo • PictoVoice</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
